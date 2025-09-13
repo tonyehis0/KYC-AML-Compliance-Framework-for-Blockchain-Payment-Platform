@@ -291,7 +291,6 @@
         risk-score: (update-risk-score (get risk-score sender-profile) risk-assessment)
       })
     )
-    
     ;; Increment transaction counter
     (var-set transaction-counter (+ tx-id u1))
     
