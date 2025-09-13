@@ -210,7 +210,6 @@
     ))
   )
 )
-
 ;; Check verification status
 (define-read-only (get-verification-status (user principal))
   (match (map-get? user-profiles { user: user })
