@@ -374,7 +374,6 @@
     u10 ;; Unknown counterparty
   )
 )
-
 ;; Calculate pattern-based risk
 (define-private (calculate-pattern-risk (user principal) (tx-type (string-ascii 20)))
   (if (is-eq tx-type "cash-intensive")
