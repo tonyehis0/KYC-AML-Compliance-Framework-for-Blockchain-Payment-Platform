@@ -54,7 +54,6 @@
     sanctions-checked: bool
   }
 )
-
 ;; AML transaction monitoring
 (define-map transaction-history
   { user: principal, tx-id: uint }
