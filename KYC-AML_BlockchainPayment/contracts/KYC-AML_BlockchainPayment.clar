@@ -97,7 +97,6 @@
     description: (string-ascii 200)
   }
 )
-
 ;; Global counters and settings
 (define-data-var transaction-counter uint u0)
 (define-data-var total-users uint u0)
