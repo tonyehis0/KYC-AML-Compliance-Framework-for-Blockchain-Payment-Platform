@@ -150,7 +150,6 @@
 ;; ========================================
 ;; KYC VERIFICATION FUNCTIONS
 ;; ========================================
-
 ;; Submit KYC documentation
 (define-public (submit-kyc-verification 
   (user principal) 
