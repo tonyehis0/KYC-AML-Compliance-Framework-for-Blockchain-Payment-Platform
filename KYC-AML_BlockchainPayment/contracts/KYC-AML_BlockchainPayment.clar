@@ -76,7 +76,6 @@
     active: bool
   }
 )
-
 ;; Blacklist and watchlist
 (define-map blacklisted-addresses
   { address: principal }
