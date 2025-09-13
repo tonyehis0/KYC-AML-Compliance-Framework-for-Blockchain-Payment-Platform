@@ -121,7 +121,6 @@
     ))
   )
 )
-
 ;; Update compliance settings
 (define-public (update-compliance-settings (enabled bool) (validity-period uint))
   (begin
