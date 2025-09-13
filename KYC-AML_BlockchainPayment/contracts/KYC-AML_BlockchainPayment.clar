@@ -331,7 +331,6 @@
     )
   )
 )
-
 ;; Calculate risk based on transaction frequency
 (define-private (calculate-frequency-risk (user principal))
   (match (map-get? user-profiles { user: user })
